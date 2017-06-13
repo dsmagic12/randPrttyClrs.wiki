@@ -1,5 +1,4 @@
-# randPrttyClrs
-JavaScript library to generate random, pretty colors
+randPrttyClrs is a JavaScript library that generates random, pretty colors
 
 <table border="0" cellpadding="2" cellspacing="2">
  <tbody>
@@ -8,11 +7,7 @@ JavaScript library to generate random, pretty colors
     <p>Limits the random colors in both their saturation and luminance values to avoid overly bright, or overly dull/gray colors</p>
    </td>
    <td width="67%">
-    <img alt="Color picker showing aproximate constraints on saturation and luminance, plus picker control explanations" border="0" src="https://github.com/dsmagic12/randPrttyClrs/blob/master/RandomPrettyColors_SL_Ranges2.png"/>
-   </td>
-  </tr>
- </tbody>
-</table
+    ![Color picker showing aproximate constraints on saturation and luminance, plus picker control explanations](https://github.com/dsmagic12/randPrttyClrs/blob/master/RandomPrettyColors_SL_Ranges2.png)able
  
 <br/>
 <H2 class='sectionHead'>Basic usage</H2>
